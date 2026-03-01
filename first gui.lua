@@ -1,9 +1,3 @@
--- COUNTER CHEATER - VERSION SIMPLE (PASTI JALAN)
-loadstring(game:HttpGet("https://raw.githubusercontent.com/GexeDev/kbbi/refs/heads/main/deepseek_lua_20260301_2388e6.lua"))()
-
--- Tunggu bentar biar load
-wait(1)
-
 -- GUI SIMPLE
 local ScreenGui = Instance.new("ScreenGui")
 ScreenGui.Parent = game.Players.LocalPlayer.PlayerGui
